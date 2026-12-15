@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>your vision · 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500&family=DM+Mono:wght@400;500&family=IM+Fell+English:ital@0;1&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4F3EF;--ink:#292725;--muted:#77716c;--line:#d8d4cd;--wine:#6B1E1E;--wash:#dce0ec}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:linear-gradient(125deg,#dce1ee,#f0f0f1 45%,#d8dce2);font-family:Georgia,serif;min-height:100vh;padding:28px 14px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1100px;margin:auto;position:relative}.spread{display:grid;grid-template-columns:1fr 1fr;gap:20px;position:relative}.page{background:var(--paper);min-height:760px;padding:44px 42px 38px;position:relative;border:1px solid #e6e2db;box-shadow:0 8px 28px #65616a12}.page:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#fff3,transparent 8%,transparent 94%,#00000005)}
+.rings{position:absolute;z-index:5;left:50%;top:0;bottom:0;width:30px;transform:translateX(-50%);display:flex;flex-direction:column;justify-content:space-around;align-items:center;pointer-events:none}.ring{height:34px;width:19px;border:3px solid #aeb1b4;border-right-color:#e8e9e9;border-bottom-color:#888d91;border-radius:50%;background:linear-gradient(90deg,#8e9398,#f7f7f5 45%,#9ca1a5);box-shadow:0 1px 2px #5555}
+h1,h2,h3,p{margin-top:0}.script{font-family:'Pinyon Script',cursive}.fell{font-family:'IM Fell English',Georgia,serif}.mono{font-family:'DM Mono',monospace;letter-spacing:.09em;text-transform:uppercase}.small{font-size:10px;color:var(--muted)}.hero{text-align:center;font-size:76px;line-height:.78;margin:10px 0 32px;font-weight:400}.hero .year{font:22px 'IM Fell English';display:inline-block;vertical-align:middle;margin:0 9px;color:var(--wine)}.kicker{text-align:center;margin-bottom:30px}.goal-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.goal-tile{border:1px solid var(--line);padding:8px;min-width:0}.photo{height:132px;background:linear-gradient(135deg,#e6e3df,#d8dce5);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}.photo img{width:100%;height:100%;object-fit:cover}.add-photo{font:10px 'DM Mono';letter-spacing:.1em;color:#777}.tile-foot{padding:10px 2px 3px}.goal-name{font:25px 'Pinyon Script';line-height:1.1}.goal-meta{font:10px 'DM Mono';text-transform:uppercase;color:var(--muted);margin:5px 0}.pill{border:1px solid var(--wine);border-radius:30px;padding:5px 10px;background:transparent;color:var(--wine);font:9px 'DM Mono';letter-spacing:.08em}.tile-foot .pill{margin-top:4px}.page-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:25px}.page-title{font:32px 'IM Fell English';margin:0}.date-nav{display:flex;align-items:center;justify-content:space-between;text-align:center;margin:12px 0 28px}.date-nav button{border:0;background:none;color:var(--muted);font:italic 16px 'Cormorant Garamond';padding:8px}.today-date{font:38px 'IM Fell English';line-height:1.05}.things{text-align:center;font:31px 'Pinyon Script';margin:0 0 18px}.task{border-top:1px solid var(--line);padding:15px 12px;display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;position:relative;cursor:pointer;min-height:76px}.task:last-child{border-bottom:1px solid var(--line)}.task.done:after{content:"DONE";position:absolute;right:64px;top:18px;color:var(--wine);font:500 14px 'DM Mono';letter-spacing:.15em;transform:rotate(-9deg);border:1px solid var(--wine);padding:3px 7px}.task-no{font:22px 'IM Fell English';color:var(--wine)}.task-title{font:16px 'IM Fell English';padding-right:40px}.task-sub{font:10px 'DM Mono';text-transform:uppercase;color:var(--muted);margin-top:4px}.task-time{font:11px 'DM Mono';color:var(--muted)}.movement{margin-top:22px;border:1px solid var(--line);padding:13px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}.movement strong{font:italic 18px 'Cormorant Garamond'}.movement button{border:1px solid var(--line);background:none;padding:6px 9px;font:9px 'DM Mono';color:var(--wine)}.streak{margin-top:25px}.dots{display:flex;gap:7px;margin:12px 0}.dot{width:12px;height:12px;border:1px solid #aaa;border-radius:50%}.dot.full{background:var(--wine);border-color:var(--wine)}.streak-count{font:italic 16px 'Cormorant Garamond'}.nav{display:flex;gap:8px;justify-content:center;margin:0 auto 14px;flex-wrap:wrap}.nav button{border:1px solid #aaa9a5;background:#f4f3efbb;padding:7px 11px;font:9px 'DM Mono';letter-spacing:.08em;color:var(--ink)}.nav button.active{background:var(--wine);color:white;border-color:var(--wine)}.mobile-rings{display:none}.single-page{display:none}.ledger{width:100%;border-collapse:collapse}.ledger th{text-align:left;font:9px 'DM Mono';letter-spacing:.1em;color:var(--muted);padding:9px 6px;border-bottom:1px solid var(--line)}.ledger td{vertical-align:top;padding:12px 6px;border-bottom:1px solid var(--line);font:14px 'IM Fell English'}.ledger tr.current td:first-child{color:var(--wine)}.ledger tr.current{background:#6b1e1e08}.month{font:14px 'IM Fell English';white-space:nowrap}.milestone{font-style:italic;margin-bottom:6px}.ledger ul{margin:0;padding-left:15px}.ledger li{margin:3px 0;font-size:13px}.goal-hero{font:48px 'Pinyon Script';margin:0}.goal-sub{font:10px 'DM Mono';letter-spacing:.1em;color:var(--wine);margin:8px 0 22px}.section-label{font:10px 'DM Mono';letter-spacing:.1em;color:var(--muted);margin:25px 0 10px}.log-list{list-style:none;padding:0;margin:0}.log-list li{padding:12px 0;border-bottom:1px solid var(--line);font:14px 'IM Fell English'}.log-time{display:block;font:9px 'DM Mono';color:var(--muted);margin-bottom:5px}.edit-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:15px}.field label{display:block;font:9px 'DM Mono';margin-bottom:6px;color:var(--muted)}.field input,.field select{width:100%;padding:9px;border:1px solid var(--line);background:#fff9;color:var(--ink)}.save{background:var(--wine);color:white;border:0;padding:10px 16px;font:10px 'DM Mono';letter-spacing:.08em}.photo-tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.photo-tools button{font:9px 'DM Mono';border:1px solid var(--line);background:none;padding:5px}.note{font:italic 14px 'Cormorant Garamond';color:var(--muted);margin:14px 0}.toast{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#292725;color:white;padding:9px 14px;font:10px 'DM Mono';z-index:20;display:none}.saving-warning{font:10px 'DM Mono';color:var(--wine);text-align:center;margin:12px 0;display:none}.footer{font:italic 14px 'Cormorant Garamond';text-align:center;color:var(--muted);margin-top:24px}
+@media(max-width:700px){body{padding:10px 8px}.spread{display:block}.page{min-height:calc(100vh - 80px);padding:26px 19px 28px;display:none}.page.show{display:block}.rings{display:none}.mobile-rings{display:flex;gap:24px;justify-content:center;margin:0 auto 10px}.mobile-rings .ring{height:23px;width:14px}.nav{margin-bottom:10px}.hero{font-size:66px;margin:14px 0 25px}.photo{height:116px}.goal-grid{gap:10px}.goal-name{font-size:23px}.today-date{font-size:32px}.date-nav button{font-size:14px}.task{padding:13px 5px;grid-template-columns:25px 1fr auto}.task-title{font-size:15px}.task.done:after{right:50px}.edit-row{grid-template-columns:1fr}.ledger td{padding:10px 4px}.month{font-size:12px}.ledger li{font-size:12px}}
+@media(min-width:701px){.nav{justify-content:flex-start}.page.left{display:block}.page.right{display:block}.page.right .screen{display:none}.page.right .screen.active{display:block}.page.left .screen{display:none}.page.left .screen.active{display:block}.page.left .screen#cover{display:block}.page.left .screen#cover:not(.active){display:none}.page.left .screen#cover.active{display:block}.page.right .screen#today{display:block}.page.right .screen#today:not(.active){display:none}.page.right .screen#today.active{display:block}.page.right .screen.active~.screen{display:none}}
+
+.mode-switch{display:flex;justify-content:center;gap:8px;margin:0 auto 14px;flex-wrap:wrap}
+.mode-btn{border:1px solid #aaa9a5;background:#f4f3efbb;padding:9px 15px;font:10px 'DM Mono';letter-spacing:.08em;color:var(--ink);cursor:pointer}
+.mode-btn.active{background:var(--wine);color:#fff;border-color:var(--wine)}
+#eximApp{display:none;max-width:1100px;margin:0 auto;background:var(--paper,#f7f5f0);border:1px solid #c9c2b7;padding:clamp(18px,3vw,34px);color:var(--ink,#292725);min-height:75vh}
+#eximApp.active{display:block}
+.exim-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line,#d8d2c8);padding-bottom:18px;margin-bottom:18px}
+.exim-title{font:42px 'Cormorant Garamond',serif;margin:0}
+.exim-sub{font:10px 'DM Mono';letter-spacing:.1em;color:var(--muted,#777);margin-top:6px}
+.exim-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 22px}
+.exim-tabs button,.exim-btn{border:1px solid #aaa9a5;background:#fff9;padding:8px 11px;font:10px 'DM Mono';cursor:pointer;color:var(--ink)}
+.exim-tabs button.active,.exim-btn.primary{background:var(--wine);color:white;border-color:var(--wine)}
+.exim-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.exim-card{border:1px solid var(--line,#d8d2c8);background:#fff9;padding:15px;min-width:0}
+.exim-card h3{font:22px 'Cormorant Garamond',serif;margin:0 0 8px}
+.exim-big{font:32px 'Cormorant Garamond',serif;color:var(--wine)}
+.exim-muted{font:11px 'DM Mono';color:var(--muted,#777);line-height:1.6}
+.exim-progress{height:7px;background:#e7e1d8;border-radius:10px;overflow:hidden;margin:9px 0}
+.exim-progress span{display:block;height:100%;background:var(--wine);width:0}
+.exim-list{display:grid;gap:9px}
+.exim-row{display:flex;align-items:flex-start;gap:10px;border-bottom:1px solid var(--line,#d8d2c8);padding:10px 0}
+.exim-row input[type=checkbox]{margin-top:4px;accent-color:var(--wine)}
+.exim-row small{display:block;color:var(--muted,#777);font:10px 'DM Mono';margin-top:4px}
+.exim-day{border:1px solid var(--line,#d8d2c8);padding:13px;margin:10px 0;background:#fff9}
+.exim-day.current{border-color:var(--wine);box-shadow:inset 3px 0 var(--wine)}
+.exim-day h3{font:20px 'Cormorant Garamond',serif;margin:0 0 4px}
+.exim-day .exim-muted{margin-bottom:8px}
+.exim-field{display:grid;gap:5px;margin:10px 0}
+.exim-field label{font:10px 'DM Mono';color:var(--muted,#777)}
+.exim-field input,.exim-field textarea,.exim-field select{width:100%;padding:10px;border:1px solid var(--line,#d8d2c8);background:#fff;color:var(--ink);font:14px inherit}
+.exim-field textarea{min-height:100px;resize:vertical}
+.exim-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.exim-note{font:13px 'Cormorant Garamond',serif;color:var(--muted,#777);line-height:1.5}
+.exim-score{font:24px 'Cormorant Garamond',serif;color:var(--wine)}
+.exim-question{padding:13px 0;border-bottom:1px solid var(--line,#d8d2c8)}
+.exim-question label{display:block;margin:7px 0;font:14px 'Cormorant Garamond',serif}
+.exim-status{font:10px 'DM Mono';padding:3px 7px;border:1px solid var(--line,#d8d2c8);display:inline-block}
+.exim-table{width:100%;border-collapse:collapse;font:13px 'Cormorant Garamond',serif}
+.exim-table th,.exim-table td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line,#d8d2c8);vertical-align:top}
+.exim-table th{font:9px 'DM Mono';color:var(--muted,#777)}
+@media(max-width:760px){#eximApp{padding:16px 12px}.exim-grid{grid-template-columns:1fr}.exim-title{font-size:34px}.exim-table{font-size:12px}}
+
+</style>
+</head>
+<body>
+<div class="mode-switch" style="display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap"><button id="modeLife" class="mode-btn active">Plan 2027(1)</button><button id="modeExim" class="mode-btn">The Exim Plan</button><button id="backupAll" class="mode-btn" type="button">download full backup</button><label class="mode-btn" for="restoreAll" style="cursor:pointer">restore backup</label><input id="restoreAll" type="file" accept="application/json" hidden></div>
+<div id="saveStatus" role="status" aria-live="polite" style="text-align:center;font:10px 'DM Mono',monospace;color:#625d57;margin:0 auto 12px">saved on this device · backup regularly to move devices</div>
+<script>
+(()=>{
+ const LIFE_KEY='visionBinder2027', EXIM_KEY='eximPlan2026';
+ const status=document.getElementById('saveStatus');
+ function showStatus(message){if(status)status.textContent=message}
+ function read(key){const raw=localStorage.getItem(key);return raw?JSON.parse(raw):null}
+ document.getElementById('backupAll').addEventListener('click',()=>{
+  try{
+   const payload={format:'personal-planner-backup',version:1,createdAt:new Date().toISOString(),lifePlanner:read(LIFE_KEY),eximPlanner:read(EXIM_KEY)};
+   const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+   a.href=url;a.download='personal-planner-full-backup.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);showStatus('full backup downloaded · keep it somewhere safe');
+  }catch(e){showStatus('backup failed · browser storage could not be read')}
+ });
+ document.getElementById('restoreAll').addEventListener('change',async e=>{
+  const file=e.target.files&&e.target.files[0];if(!file)return;
+  try{
+   const payload=JSON.parse(await file.text());
+   if(payload.format!=='personal-planner-backup'||payload.version!==1)throw new Error('Unsupported backup');
+   if(!confirm('Restore this backup? It will replace the saved data for both planners in this browser.'))return;
+   if(payload.lifePlanner)localStorage.setItem(LIFE_KEY,JSON.stringify(payload.lifePlanner));else localStorage.removeItem(LIFE_KEY);
+   if(payload.eximPlanner)localStorage.setItem(EXIM_KEY,JSON.stringify(payload.eximPlanner));else localStorage.removeItem(EXIM_KEY);
+   showStatus('backup restored · reloading planner');location.reload();
+  }catch(err){showStatus('could not restore · choose a valid full planner backup')}
+  finally{e.target.value=''}
+ });
+ try{localStorage.setItem('__planner_test__','1');localStorage.removeItem('__planner_test__');}
+ catch(e){showStatus('warning: browser storage is blocked or unavailable')}
+ window.addEventListener('pagehide',()=>{try{const life=localStorage.getItem(LIFE_KEY),exim=localStorage.getItem(EXIM_KEY);if(life&&JSON.parse(life)){}if(exim&&JSON.parse(exim)){}}catch(e){}});
+ window.addEventListener('storage',e=>{if(e.key===LIFE_KEY||e.key===EXIM_KEY)showStatus('planner data changed in another tab · reload to see the latest version')});
+})();
+</script>
+<div class="shell" id="lifePlanner">
+<div class="mobile-rings"><i class="ring"></i><i class="ring"></i><i class="ring"></i></div>
+<div class="nav" id="nav">
+<button data-view="cover" class="active">cover</button><button data-view="today">today</button><button data-view="log">log</button><button data-view="edit">edit goals</button>
+</div>
+<div class="spread">
+<div class="rings"><i class="ring"></i><i class="ring"></i><i class="ring"></i><i class="ring"></i><i class="ring"></i><i class="ring"></i></div>
+<section class="page left" id="leftPage">
+<div class="screen active" id="cover">
+<div class="kicker mono small">a little life, intentionally lived</div>
+<h1 class="hero"><span class="script">your</span><span class="year">2027</span><span class="script">vision</span></h1>
+<div class="goal-grid" id="coverGrid"></div>
+<div class="footer">made of plans, patience & possibility</div>
+</div>
+</section>
+<section class="page right" id="rightPage">
+<div class="screen active" id="today">
+<div class="page-head"><span class="mono small">daily pages</span><span class="mono small">no. 2027</span></div>
+<div class="date-nav"><button id="yesterday"></button><div class="today-date" id="dateTitle"></div><button id="tomorrow"></button></div>
+<h2 class="things"><span class="script">today's</span> 3 things</h2>
+<div id="tasks"></div>
+<div class="movement"><div><span class="mono small">daily movement</span><br><strong>20–30 minutes after class</strong><div class="small">walk, strength or stretch · easy version: 5 minutes</div></div><button id="moveBtn">mark done</button></div>
+<div class="movement" id="personalTaskPanel" style="display:block;margin-top:12px">
+ <div style="width:100%">
+  <span class="mono small">little things to remember</span>
+  <div id="personalTaskList" style="margin:8px 0"></div>
+  <div style="display:flex;gap:7px;flex-wrap:wrap">
+   <input id="personalTaskInput" aria-label="Add a personal task" placeholder="add a task for today…" style="flex:1;min-width:150px;padding:8px;border:1px solid var(--line);background:#fff9">
+   <button id="addPersonalTask" type="button">add</button>
+  </div>
+ </div>
+</div>
+<div class="streak"><div class="mono small">your steady days</div><div class="dots" id="dots"></div><div class="streak-count" id="streakText"></div></div>
+<div class="saving-warning" id="warning">Browser storage is unavailable. Download a backup and try another browser.</div>
+</div>
+<div class="screen" id="goalScreen"></div>
+<div class="screen" id="logScreen">
+<div class="page-head"><h2 class="page-title">the little log</h2><span class="mono small">every step counts</span></div><ul class="log-list" id="logList"></ul>
+</div>
+<div class="screen" id="editScreen">
+<div class="page-head"><h2 class="page-title">edit your goals</h2><span class="mono small">keep becoming</span></div>
+<div id="editForms"></div>
+<p class="note">changing a goal keeps your past entries and rebuilds its plan from today.</p>
+</div>
+</section>
+</div>
+<div class="toast" id="toast"></div>
+</div>
+
+<section id="eximApp" aria-label="The Exim Plan">
+  <div class="exim-head">
+    <div><h1 class="exim-title">the exim plan</h1><div class="exim-sub">EXIM BANK · MANAGEMENT TRAINEE — DIGITAL TECHNOLOGY</div></div>
+    <div class="exim-muted" id="eximCountdown">14-day first-pass plan · exam date to be confirmed</div>
+  </div>
+  <div class="exim-tabs" role="tablist">
+    <button data-exim-tab="dashboard" class="active">dashboard</button>
+    <button data-exim-tab="syllabus">syllabus</button>
+    <button data-exim-tab="lesson">lesson & quiz</button>
+    <button data-exim-tab="timer">study hours</button>
+    <button data-exim-tab="notes">notes</button>
+    <button data-exim-tab="mocks">mock tests</button>
+    <button data-exim-tab="settings">backup & settings</button>
+  </div>
+  <div id="eximContent"></div>
+  <p class="exim-note">Your EXIM preparation is stored separately from Plan 2027(1) in this browser. Use “download full backup” above to save both planners together. This planner does not send external reminders; check the official EXIM Bank careers page for exam notices and call letters.</p>
+</section>
+<script>
+(()=>{
+const KEY='eximPlan2026';
+const syllabus=[
+['Dec 14 · Day 1','DBMS fundamentals','DBMS vs RDBMS, keys, relationships, normalisation, anomalies'],
+['Dec 15 · Day 2','SQL basics','DDL, DML, DCL, TCL, SELECT, filtering, sorting, constraints'],
+['Dec 16 · Day 3','SQL queries','Joins, subqueries, aggregate/string functions, views, indexes'],
+['Dec 17 · Day 4','PL/SQL and Oracle','Procedures, functions, cursors, triggers, packages, exceptions'],
+['Dec 18 · Day 5','Transactions and optimisation','ACID, concurrency, isolation, locks, deadlocks, indexing, query optimisation'],
+['Dec 19 · Day 6','C and C++','Syntax, pointers/references, memory, functions, classes, STL basics'],
+['Dec 20 · Day 7','Java and OOP','OOP pillars, interfaces, exceptions, collections, JVM; week-one review'],
+['Dec 21 · Day 8','Python','Data types, collections, functions, modules, exceptions, file handling'],
+['Dec 22 · Day 9','Data structures and algorithms','Arrays, linked lists, stacks, queues, trees, searching, sorting, Big-O'],
+['Dec 23 · Day 10','Computer networks','OSI/TCP-IP, IP, DNS, HTTP/HTTPS, TCP/UDP, routing, firewalls'],
+['Dec 24 · Day 11','Cybersecurity','CIA triad, cryptography, authentication, network security, OWASP Top 10'],
+['Dec 25 · Day 12','Operating systems','Processes, threads, scheduling, memory, virtual memory, deadlocks, file systems'],
+['Dec 26 · Day 13','Infrastructure and emerging tech','Bank IT architecture, data centres, SDLC, Agile, DevSecOps, cloud, AI/ML, GenAI, BI'],
+['Dec 27 · Day 14','Full subjective mock','150-minute practice: 40-mark case study + six descriptive answers (60 marks)']
+];
+const lessons={
+ dbms:{title:'Lesson 1 · DBMS fundamentals',topics:['DBMS vs RDBMS','Tables, rows, columns, schema and instance','One-to-one, one-to-many and many-to-many relationships','Primary, foreign, candidate, alternate, composite and unique keys','1NF, 2NF, 3NF and BCNF','Insertion, update and deletion anomalies'],questions:[
+ {q:'Which key uniquely identifies each row in a table?',o:['Foreign key','Primary key','Non-key attribute','View'],a:1,e:'A primary key uniquely identifies each record and cannot contain NULL values.'},
+ {q:'A foreign key is mainly used to:',o:['Sort rows','Encrypt a column','Enforce a relationship between tables','Remove duplicates from every column'],a:2,e:'A foreign key references a candidate/primary key in another (or the same) table.'},
+ {q:'Which normal form removes partial dependency on a composite key?',o:['1NF','2NF','3NF','BCNF'],a:1,e:'2NF requires 1NF and no non-key attribute to depend on only part of a candidate key.'},
+ {q:'A table with repeating groups violates:',o:['1NF','2NF','3NF','BCNF'],a:0,e:'1NF requires atomic values and no repeating groups.'},
+ {q:'Which anomaly occurs when changing one fact requires multiple row updates?',o:['Insertion anomaly','Update anomaly','Deletion anomaly','Join anomaly'],a:1,e:'An update anomaly occurs when the same fact is duplicated and must be changed in several places.'},
+ {q:'A candidate key that is not selected as the primary key is called:',o:['Alternate key','Foreign key','Surrogate row','Composite index'],a:0,e:'An alternate key is a candidate key not chosen as the primary key.'},
+ {q:'A many-to-many relationship is commonly implemented using:',o:['A single text field','A junction/bridge table','A trigger only','A view only'],a:1,e:'A junction table stores foreign keys to each participating table.'},
+ {q:'A table is in 3NF when it is in 2NF and has no:',o:['Primary key','Foreign key','Transitive dependency of non-key attributes on a key','Rows'],a:2,e:'3NF removes transitive dependencies of non-key attributes on candidate keys.'}
+ ]},
+ sql:{title:'Lesson 2 · SQL queries, joins and constraints',topics:['SELECT, WHERE, ORDER BY, DISTINCT','INSERT, UPDATE, DELETE','INNER, LEFT, RIGHT and FULL joins','GROUP BY and HAVING','Scalar and correlated subqueries','NOT NULL, UNIQUE, PRIMARY KEY, FOREIGN KEY, CHECK and DEFAULT'],questions:[
+ {q:'Which clause filters groups after GROUP BY?',o:['WHERE','HAVING','ORDER BY','DISTINCT'],a:1,e:'HAVING filters grouped/aggregated results; WHERE filters rows before grouping.'},
+ {q:'Which join returns all rows from the left table and matching rows from the right?',o:['INNER JOIN','RIGHT JOIN','LEFT JOIN','CROSS JOIN'],a:2,e:'LEFT JOIN preserves every left-side row; unmatched right-side values become NULL.'},
+ {q:'Which command changes existing rows?',o:['INSERT','UPDATE','CREATE','ALTER'],a:1,e:'UPDATE modifies existing records, usually with a WHERE condition.'},
+ {q:'Which constraint prevents NULL values?',o:['CHECK','DEFAULT','NOT NULL','FOREIGN KEY'],a:2,e:'NOT NULL requires a value for the column.'},
+ {q:'Which aggregate counts rows?',o:['SUM()','COUNT()','AVG()','MAX()'],a:1,e:'COUNT(*) counts rows; COUNT(column) counts non-NULL values.'},
+ {q:'Which clause sorts query output?',o:['GROUP BY','HAVING','ORDER BY','WHERE'],a:2,e:'ORDER BY sorts the result set.'},
+ {q:'A subquery that refers to columns from its outer query is:',o:['Static query','Correlated subquery','Cartesian query','DDL query'],a:1,e:'A correlated subquery depends on the current row of the outer query.'},
+ {q:'Which join returns only matching rows?',o:['INNER JOIN','LEFT JOIN','FULL OUTER JOIN','CROSS JOIN'],a:0,e:'INNER JOIN returns rows where the join condition matches on both sides.'}
+ ]}
+};
+let data={version:1,started:'2026-12-14',selectedDay:0,completed:{},dailyTasks:{},notes:'',weakTopics:[],quizResults:[],mocks:[],customTasks:[],examDate:'',studyMinutes:210,studySessions:[],activeStudySession:null};
+function load(){try{const raw=localStorage.getItem(KEY);if(raw){const old=JSON.parse(raw);data={...data,...old};}}catch(e){toast('Saved EXIM data could not be read. Export/backup may be needed.');}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data));const st=document.getElementById('saveStatus');if(st)st.textContent='saved on this device · '+new Date().toLocaleTimeString();return true}catch(e){toast('Could not save: browser storage may be full. Download a full backup.');return false}}
+function segmentsMs(segments){return (segments||[]).reduce((n,s)=>n+Math.max(0,new Date(s.end)-new Date(s.start)),0)}
+function sessionFocusMs(s){return segmentsMs(s.focusSegments)+(s.status==='running'&&s.currentFocusStart?Math.max(0,Date.now()-new Date(s.currentFocusStart)):0)}
+function sessionBreakMs(s){return segmentsMs(s.breakSegments)+(s.status==='paused'&&s.currentBreakStart?Math.max(0,Date.now()-new Date(s.currentBreakStart)):0)}
+function totalMsForAll(){return (data.studySessions||[]).reduce((n,s)=>n+(s.focusMs||0),0)+(data.activeStudySession?sessionFocusMs(data.activeStudySession):0)}
+function toast(s){let el=document.getElementById('eximToast');if(!el){el=document.createElement('div');el.id='eximToast';el.style.cssText='position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#292725;color:white;padding:10px 14px;font:11px monospace;z-index:99';document.body.appendChild(el)}el.textContent=s;el.style.display='block';setTimeout(()=>el.style.display='none',2400)}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const allChecks=()=>Object.values(data.completed).filter(Boolean).length;
+const allCount=()=>syllabus.length*4;
+function tab(name){document.querySelectorAll('[data-exim-tab]').forEach(b=>b.classList.toggle('active',b.dataset.eximTab===name));render(name)}
+function render(name='dashboard'){
+ const root=$('eximContent');
+ if(name==='dashboard'){
+  let pct=Math.round(allChecks()/allCount()*100);
+  // Calendar-based progression: the plan advances one day at local midnight,
+  // independently of how many completion checkboxes have been ticked.
+  const planStart=new Date((data.started||'2026-12-14')+'T00:00:00');
+  const today=new Date(); today.setHours(0,0,0,0);
+  const elapsedDays=Math.floor((today-planStart)/86400000);
+  const currentDay=elapsedDays<0?0:elapsedDays;
+  const todayIndex=currentDay<syllabus.length?currentDay:-1;
+  root.innerHTML=`<div class="exim-grid">
+   <div class="exim-card"><div class="exim-muted">SYLLABUS COMPLETION</div><div class="exim-big">${pct}%</div><div class="exim-progress"><span style="width:${pct}%"></span></div><div class="exim-muted">${allChecks()} of ${allCount()} study blocks completed</div></div>
+   <div class="exim-card"><div class="exim-muted">TODAY'S STUDY DAY</div><div class="exim-big">${todayIndex<0?'Review': 'Day '+(todayIndex+1)}</div><div>${todayIndex<0?'The 14-day first pass is complete. Focus on revision and mocks.':esc(syllabus[todayIndex][1])}</div></div>
+   <div class="exim-card"><div class="exim-muted">RECENT QUIZ RESULTS</div><div class="exim-big">${data.quizResults.length?data.quizResults[data.quizResults.length-1].score+'/8':'—'}</div><div class="exim-muted">${data.quizResults.length?'Latest recorded quiz':'Lesson 1 quiz is still waiting'}</div></div>
+  </div>
+  <div class="exim-card" style="margin-top:13px"><h3>today's study blocks</h3><div class="exim-muted">Suggested evening structure · adjust the minutes in settings</div>
+   <div class="exim-list">${[['5:45–7:15 PM','Concepts · 90 min'],['7:30–8:15 PM','SQL / coding practice · 45 min'],['9:00–9:45 PM','Descriptive answer writing · 45 min'],['10:00–10:30 PM','Case study, revision and quiz · 30 min']].map(x=>`<div class="exim-row"><div><b>${x[0]}</b><small>${x[1]}</small></div></div>`).join('')}</div></div>
+  <div class="exim-card" style="margin-top:13px"><h3>continue where you stopped</h3><p>${(()=>{const quizDone=data.quizResults.some(r=>(r.lesson||'').toLowerCase().includes('dbms fundamentals'));const caseDone=!!(data.caseAnswer&&data.caseAnswer.trim());if(quizDone&&caseDone)return 'Lesson 1 — DBMS fundamentals is complete. Your quiz and case-study answer are saved.';if(quizDone)return 'Lesson 1 quiz completed ('+data.quizResults.filter(r=>(r.lesson||'').toLowerCase().includes('dbms fundamentals')).slice(-1)[0].score+'/8). Your bank-normalisation case study is still pending.';if(caseDone)return 'Your bank-normalisation case-study answer is saved. The 8-question Lesson 1 quiz is still pending.';return 'Lesson 1 — DBMS fundamentals has been taught. Its 8-question quiz and bank-normalisation case study are still pending.';})()}</p><div class="exim-actions"><button class="exim-btn primary" id="continueLesson">${(()=>{const quizDone=data.quizResults.some(r=>(r.lesson||'').toLowerCase().includes('dbms fundamentals'));const caseDone=!!(data.caseAnswer&&data.caseAnswer.trim());return quizDone&&caseDone?'open Day 2 lesson':quizDone?'continue Lesson 1 case study': 'continue Lesson 1 quiz';})()}</button><button class="exim-btn" data-goto="syllabus">open 14-day syllabus</button></div></div>
+  <div class="exim-card" style="margin-top:13px"><h3>your added tasks</h3><div id="customTaskList">${data.customTasks.length?data.customTasks.map((t,i)=>`<div class="exim-row"><input type="checkbox" data-custom-done="${i}" ${t.done?'checked':''}><div>${esc(t.text)}<small>${esc(t.when||'Any time')}</small></div><button class="exim-btn" data-custom-delete="${i}">remove</button></div>`).join(''):'<p class="exim-muted">Add reminders for the small things you want to do during the day.</p>'}</div><div class="exim-field"><label>ADD A PERSONAL TASK</label><input id="customText" placeholder="e.g. revise SQL joins / print admit card checklist"></div><div class="exim-field"><label>WHEN</label><input id="customWhen" placeholder="e.g. after dinner"></div><button class="exim-btn primary" id="addCustom">add task</button></div>`;
+  $('continueLesson').onclick=()=>{const quizDone=data.quizResults.some(r=>(r.lesson||'').toLowerCase().includes('dbms fundamentals'));const caseDone=!!(data.caseAnswer&&data.caseAnswer.trim());data.selectedDay=quizDone&&caseDone?1:0;save();tab('lesson')};
+  root.querySelectorAll('[data-goto]').forEach(b=>b.onclick=()=>tab(b.dataset.goto));
+  $('addCustom').onclick=()=>{let text=$('customText').value.trim();if(!text)return toast('Write a task first.');data.customTasks.push({text,when:$('customWhen').value.trim(),done:false});save();render('dashboard')};
+  root.querySelectorAll('[data-custom-done]').forEach(b=>b.onchange=()=>{data.customTasks[+b.dataset.customDone].done=b.checked;save()});
+  root.querySelectorAll('[data-custom-delete]').forEach(b=>b.onclick=()=>{data.customTasks.splice(+b.dataset.customDelete,1);save();render('dashboard')});
+ }
+ if(name==='syllabus'){
+  root.innerHTML=`<div class="exim-card"><h3>14-day first-pass schedule</h3><p class="exim-note">This is a compressed first pass, not a guarantee of mastery. Adjust it when the official exam date/call letter is confirmed. Each day has four separate completion checks.</p></div>`+syllabus.map((d,i)=>`<div class="exim-day ${i===data.selectedDay?'current':''}"><h3>${esc(d[0])} · ${esc(d[1])}</h3><div class="exim-muted">${esc(d[2])}</div><div class="exim-list">${[['concepts','Learn concepts'],['practice','SQL / coding practice'],['writing','Write a descriptive answer'],['case','Case study / revision']].map(([k,label])=>`<label class="exim-row"><input type="checkbox" data-check="${i}-${k}" ${data.completed[i+'-'+k]?'checked':''}><span>${label}</span></label>`).join('')}</div><div class="exim-actions"><button class="exim-btn" data-day="${i}">open lesson / notes</button></div></div>`).join('');
+  root.querySelectorAll('[data-check]').forEach(b=>b.onchange=()=>{data.completed[b.dataset.check]=b.checked;save();render('syllabus')});
+  root.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{data.selectedDay=+b.dataset.day;save();tab('lesson')});
+ }
+ if(name==='lesson'){
+  let day=data.selectedDay, lesson=day===0?lessons.dbms:day===1?lessons.sql:null;
+  root.innerHTML=`<div class="exim-card"><h3>lesson selector</h3><div class="exim-field"><label>CHOOSE A LESSON</label><select id="lessonSelect">${syllabus.map((d,i)=>`<option value="${i}" ${i===day?'selected':''}>Day ${i+1} · ${esc(d[1])}</option>`).join('')}</select></div><p class="exim-note">${lesson?'Study the topic list, then take the practice quiz. Quiz scores are saved to your weak-topic tracker.':`This lesson is in your schedule. The guided lesson content will be added as you reach it; use the syllabus checklist and notes meanwhile.`}</p></div>`+
+  (lesson?`<div class="exim-card" style="margin-top:12px"><h3>${esc(lesson.title)}</h3><ul>${lesson.topics.map(t=>`<li style="margin:7px 0">${esc(t)}</li>`).join('')}</ul><h3 style="margin-top:20px">8-question practice quiz</h3><form id="quizForm">${lesson.questions.map((q,i)=>`<div class="exim-question"><b>${i+1}. ${esc(q.q)}</b>${q.o.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div>`).join('')}<div class="exim-actions"><button class="exim-btn primary" type="submit">submit quiz</button></div></form><div id="quizResult"></div></div>`:'')+
+  `<div class="exim-card" style="margin-top:12px"><h3>case-study practice</h3><p>Bank stores customer and account details in one table, repeating customer name and address for every account. Explain the anomalies this can cause and redesign the tables using normalisation.</p><div class="exim-field"><label>YOUR ANSWER / DRAFT</label><textarea id="caseAnswer" placeholder="Write your answer here...">${esc(data.caseAnswer||'')}</textarea></div><button class="exim-btn" id="saveCase">save case-study answer</button></div>`;
+  $('lessonSelect').onchange=()=>{data.selectedDay=+$('lessonSelect').value;save();render('lesson')};
+  if(lesson){$('quizForm').onsubmit=e=>{e.preventDefault();let score=0,unanswered=[];lesson.questions.forEach((q,i)=>{let a=document.querySelector(`input[name="q${i}"]:checked`);if(!a)unanswered.push(i+1);else if(+a.value===q.a)score++});if(unanswered.length)return toast('Answer all 8 questions first.');let review=lesson.questions.map((q,i)=>({q:q.q,correct:+document.querySelector(`input[name="q${i}"]:checked`).value===q.a,explanation:q.e,selected:+document.querySelector(`input[name="q${i}"]:checked`).value,answer:q.a}));data.quizResults.push({lesson:lesson.title,score,total:8,at:new Date().toISOString(),review});data.weakTopics=lesson.questions.filter((q,i)=>+document.querySelector(`input[name="q${i}"]:checked`).value!==q.a).map(q=>q.q);save();$('quizResult').innerHTML=`<p class="exim-score">Score: ${score}/8</p>${lesson.questions.map((q,i)=>`<div class="exim-question"><b>${i+1}. ${esc(q.q)}</b><div class="exim-muted">Correct answer: ${esc(q.o[q.a])}</div><p class="exim-note">${esc(q.e)}</p></div>`).join('')}`;};}
+  $('saveCase').onclick=()=>{data.caseAnswer=$('caseAnswer').value;save();toast('Case-study answer saved.')};
+ }
+ if(name==='timer'){
+  if(!Array.isArray(data.studySessions))data.studySessions=[];
+  if(!('activeStudySession' in data))data.activeStudySession=null;
+  const active=data.activeStudySession;
+  const totalMs=data.studySessions.reduce((sum,s)=>sum+(s.focusMs||0),0)+(active?sessionFocusMs(active):0);
+  const fmt=ms=>{ms=Math.max(0,Math.floor(ms/1000));const h=Math.floor(ms/3600),m=Math.floor(ms%3600/60),sec=ms%60;return `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(sec).padStart(2,'0')}`};
+  const localTime=iso=>iso?new Date(iso).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}):'—';
+  const localDate=iso=>iso?new Date(iso).toLocaleDateString([],{day:'numeric',month:'short',year:'numeric'}):'';
+  root.innerHTML=`<div class="exim-grid">
+   <div class="exim-card"><div class="exim-muted">TOTAL FOCUSED STUDY TIME</div><div class="exim-big" id="timerTotal">${fmt(totalMs)}</div><div class="exim-muted">Breaks are excluded.</div></div>
+   <div class="exim-card"><div class="exim-muted">TODAY'S FOCUSED TIME</div><div class="exim-big" id="timerToday">${fmt(data.studySessions.filter(s=>s.date===new Date().toLocaleDateString('en-CA')).reduce((a,s)=>a+(s.focusMs||0),0)+(active&&active.date===new Date().toLocaleDateString('en-CA')?sessionFocusMs(active):0))}</div><div class="exim-muted">Across all study sessions today.</div></div>
+   <div class="exim-card"><div class="exim-muted">RECORDED SESSIONS</div><div class="exim-big">${data.studySessions.length+(active?1:0)}</div><div class="exim-muted">Completed and current sessions.</div></div>
+  </div>
+  <div class="exim-card" style="margin-top:13px">
+   <h3>actual study session</h3>
+   <p class="exim-note">Start when you begin studying. Pause whenever you take a break, resume when you return, and end when you're done. Only focused time counts toward your study hours.</p>
+   <div style="font:42px 'Cormorant Garamond',serif;color:var(--wine);margin:12px 0" id="timerElapsed">${active?fmt(sessionFocusMs(active)):'00:00:00'}</div>
+   <div class="exim-muted" id="timerState">${active?(active.status==='running'?'FOCUS SESSION RUNNING':'ON A BREAK'):'NO ACTIVE SESSION'}</div>
+   <div class="exim-muted" style="margin:7px 0 14px" id="timerBreak">${active?'Break time: '+fmt(sessionBreakMs(active)):'Your start, break, resume and end times will be recorded.'}</div>
+   <div class="exim-actions">
+    ${!active?'<button class="exim-btn primary" id="startStudy">start studying</button>':active.status==='running'?'<button class="exim-btn" id="pauseStudy">take a break</button><button class="exim-btn primary" id="endStudy">end session</button>':'<button class="exim-btn primary" id="resumeStudy">resume studying</button><button class="exim-btn" id="endStudy">end session</button>'}
+   </div>
+   ${active?`<p class="exim-muted" style="margin-top:12px">Started at ${localTime(active.startedAt)} · ${localDate(active.startedAt)}</p>`:''}
+  </div>
+  <div class="exim-card" style="margin-top:13px"><h3>session history</h3>${data.studySessions.length?`<div style="overflow-x:auto"><table class="exim-table"><tr><th>Date</th><th>Started</th><th>Ended</th><th>Focused</th><th>Breaks</th><th>Timeline</th></tr>${data.studySessions.map(s=>`<tr><td>${esc(s.date)}</td><td>${localTime(s.startedAt)}</td><td>${localTime(s.endedAt)}</td><td>${fmt(s.focusMs||0)}</td><td>${fmt(s.breakMs||0)}</td><td>${(s.events||[]).map(ev=>`${esc(ev.type)} ${localTime(ev.at)}`).join('<br>')}</td></tr>`).join('')}</table></div>`:'<p class="exim-muted">No sessions yet. Your first study session will appear here.</p>'}</div>`;
+  const updateClock=()=>{
+   const a=data.activeStudySession;if(!a)return;
+   const focused=sessionFocusMs(a),breaks=sessionBreakMs(a);
+   const el=$('timerElapsed'),br=$('timerBreak'),tot=$('timerTotal'),today=$('timerToday');
+   if(el)el.textContent=fmt(focused);if(br)br.textContent='Break time: '+fmt(breaks);if(tot)tot.textContent=fmt(totalMsForAll());
+   if(today){const todayKey=new Date().toLocaleDateString('en-CA');today.textContent=fmt(data.studySessions.filter(s=>s.date===todayKey).reduce((n,s)=>n+(s.focusMs||0),0)+(a.date===todayKey?focused:0));}
+  };
+  if(window.__studyTimerInterval)clearInterval(window.__studyTimerInterval);
+  if(active&&active.status==='running')window.__studyTimerInterval=setInterval(updateClock,1000);
+  const recordEvent=(type,at)=>{active.events=active.events||[];active.events.push({type,at:new Date(at).toISOString()})};
+  $('startStudy')?.addEventListener('click',()=>{const now=new Date();data.activeStudySession={id:'study-'+now.getTime(),date:now.toLocaleDateString('en-CA'),startedAt:now.toISOString(),status:'running',focusSegments:[],breakSegments:[],currentFocusStart:now.toISOString(),events:[{type:'Started',at:now.toISOString()}]};save();render('timer')});
+  $('pauseStudy')?.addEventListener('click',()=>{const a=data.activeStudySession,now=new Date();if(!a)return;a.focusSegments.push({start:a.currentFocusStart,end:now.toISOString()});a.currentFocusStart=null;a.currentBreakStart=now.toISOString();a.status='paused';recordEvent('Break started',now);save();render('timer')});
+  $('resumeStudy')?.addEventListener('click',()=>{const a=data.activeStudySession,now=new Date();if(!a)return;a.breakSegments.push({start:a.currentBreakStart,end:now.toISOString()});a.currentBreakStart=null;a.currentFocusStart=now.toISOString();a.status='running';recordEvent('Resumed',now);save();render('timer')});
+  $('endStudy')?.addEventListener('click',()=>{const a=data.activeStudySession,now=new Date();if(!a)return;if(a.status==='running')a.focusSegments.push({start:a.currentFocusStart,end:now.toISOString()});else a.breakSegments.push({start:a.currentBreakStart,end:now.toISOString()});a.endedAt=now.toISOString();a.status='ended';a.focusMs=segmentsMs(a.focusSegments);a.breakMs=segmentsMs(a.breakSegments);recordEvent('Ended',now);data.studySessions.unshift(a);data.activeStudySession=null;save();render('timer');toast('Study session saved.')});
+ }
+ if(name==='notes'){
+  root.innerHTML=`<div class="exim-card"><h3>your preparation notebook</h3><p class="exim-note">Keep concise definitions, code patterns, mistakes, formulas and answer frameworks in one place.</p><div class="exim-field"><label>NOTES</label><textarea id="notesArea" style="min-height:300px" placeholder="Write your notes here...">${esc(data.notes)}</textarea></div><button class="exim-btn primary" id="saveNotes">save notes</button><div class="exim-field"><label>WEAK TOPICS FROM LATEST QUIZ</label>${data.weakTopics.length?'<ul>'+data.weakTopics.map(t=>`<li>${esc(t)}</li>`).join('')+'</ul>':'<span class="exim-muted">No weak topics recorded yet.</span>'}</div></div>`;
+  $('saveNotes').onclick=()=>{data.notes=$('notesArea').value;save();toast('Notes saved.')};
+ }
+ if(name==='mocks'){
+  root.innerHTML=`<div class="exim-card"><h3>subjective mock-test tracker</h3><p class="exim-note">Official pattern noted for this preparation: Professional Knowledge subjective paper, 100 marks / 150 minutes; Part I compulsory case study/question (40), Part II attempt 6 of 8 questions (60). Written test 70%, interview 30%. Confirm details against the latest official notice.</p><div class="exim-field"><label>DATE</label><input type="date" id="mockDate" value="${new Date().toISOString().slice(0,10)}"></div><div class="exim-field"><label>CASE STUDY SCORE (OUT OF 40)</label><input type="number" id="mockCase" min="0" max="40"></div><div class="exim-field"><label>DESCRIPTIVE SCORE (OUT OF 60)</label><input type="number" id="mockDesc" min="0" max="60"></div><div class="exim-field"><label>TIME USED (MINUTES)</label><input type="number" id="mockTime" min="1" max="300" value="150"></div><div class="exim-field"><label>WHAT WENT WELL / WHAT TO FIX</label><textarea id="mockReview" placeholder="Record accuracy, structure, time management and topics to revise."></textarea></div><button class="exim-btn primary" id="saveMock">save mock result</button></div><div class="exim-card" style="margin-top:12px"><h3>past mock records</h3>${data.mocks.length?`<table class="exim-table"><tr><th>Date</th><th>Score</th><th>Time</th><th>Review</th></tr>${data.mocks.map(m=>`<tr><td>${esc(m.date)}</td><td>${m.total}/100</td><td>${m.time}m</td><td>${esc(m.review)}</td></tr>`).join('')}</table>`:'<p class="exim-muted">No mock tests recorded yet.</p>'}</div>`;
+  $('saveMock').onclick=()=>{let c=+$('mockCase').value,d=+$('mockDesc').value,t=+$('mockTime').value;if(!Number.isFinite(c)||c<0||c>40||!Number.isFinite(d)||d<0||d>60||!t||t<1||t>300)return toast('Enter valid scores and time.');data.mocks.push({date:$('mockDate').value,case:c,desc:d,total:c+d,time:t,review:$('mockReview').value});save();render('mocks')};
+ }
+ if(name==='settings'){
+  root.innerHTML=`<div class="exim-card"><h3>exam and study settings</h3><div class="exim-field"><label>CONFIRMED EXAM DATE (LEAVE BLANK UNTIL OFFICIAL)</label><input type="date" id="examDate" value="${esc(data.examDate)}"></div><div class="exim-field"><label>DAILY STUDY TARGET (MINUTES)</label><input type="number" id="studyMinutes" min="15" max="900" value="${data.studyMinutes}"></div><button class="exim-btn primary" id="saveSettings">save settings</button></div><div class="exim-card" style="margin-top:12px"><h3>data backup</h3><p class="exim-note">Export your EXIM progress regularly. Importing replaces only The Exim Plan data, not Plan 2027(1).</p><div class="exim-actions"><button class="exim-btn" id="exportData">export backup</button><label class="exim-btn">import backup <input id="importData" type="file" accept="application/json" hidden></label><button class="exim-btn" id="resetData">reset EXIM data</button></div></div>`;
+  $('saveSettings').onclick=()=>{let n=+$('studyMinutes').value;if(n<15||n>900)return toast('Choose 15–900 minutes.');data.examDate=$('examDate').value;data.studyMinutes=n;save();toast('Settings saved.')};
+  $('exportData').onclick=()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='the-exim-plan-backup.json';a.click();URL.revokeObjectURL(url)};
+  $('importData').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let x=JSON.parse(await f.text());if(!x||typeof x!=='object'||!x.completed||!Array.isArray(x.quizResults))throw Error();data={...data,...x};save();render('settings');toast('Backup imported.')}catch(err){toast('That backup file is not valid.')}};
+  $('resetData').onclick=()=>{if(confirm('Reset The Exim Plan only? This will erase its study progress, notes, quizzes and mocks.')){localStorage.removeItem(KEY);data={version:1,started:'2026-12-14',selectedDay:0,completed:{},dailyTasks:{},notes:'',weakTopics:[],quizResults:[],mocks:[],customTasks:[],examDate:'',studyMinutes:210,studySessions:[],activeStudySession:null};render('dashboard');toast('EXIM planner reset.')}};
+ }
+ if(data.examDate){let days=Math.ceil((new Date(data.examDate+'T00:00:00')-new Date())/86400000);$('eximCountdown').textContent=days>=0?`${days} days until your confirmed exam date`:`Exam date was ${Math.abs(days)} days ago`;}
+}
+document.querySelectorAll('[data-exim-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.eximTab));
+$('modeLife').onclick=()=>{ $('modeLife').classList.add('active');$('modeExim').classList.remove('active');$('lifePlanner').style.display='block';$('eximApp').classList.remove('active')};
+$('modeExim').onclick=()=>{ $('modeExim').classList.add('active');$('modeLife').classList.remove('active');$('lifePlanner').style.display='none';$('eximApp').classList.add('active');tab('dashboard')};
+load();render('dashboard');
+})();
+</script>
+
+<script>
+(()=>{
+const baseGoals=[
+{id:'career',name:'good banking job',deadline:'2027-05',why:'security, growth and a new chapter',type:'study'},
+{id:'diamond',name:'diamond jewellery',deadline:'2027-12',why:'something beautiful that you love',type:'save'},
+{id:'travel',name:'a trip to remember',deadline:'2027-12',why:'memories beyond the things we own',type:'travel'},
+{id:'home',name:'house or land savings',deadline:'long-term',why:'a place of your own and future security',type:'save'}
+];
+const months=['january','february','march','april','may','june','july','august','september','october','november','december'];
+const planText={
+career:[
+['set your exam map','list target bank exams and eligibility','compare syllabi and exam patterns','make a realistic weekly study tracker'],
+['build core concepts','study one quantitative aptitude topic','revise one reasoning concept with examples','practise english comprehension and grammar'],
+['increase question practice','solve a timed quant practice set','complete a reasoning sectional test','review errors and record weak topics'],
+['mock-test discipline','attempt one full-length mock test','analyse accuracy, speed and skipped questions','revise the three weakest topics'],
+['exam-ready execution','revise formulas and reasoning shortcuts','take timed mocks and analyse each one','track applications, admit cards and exam dates']
+],
+diamond:[
+['make the dream measurable','check current jewellery prices and making charges','choose a monthly savings amount','start a separate jewellery savings note'],
+['build the jewellery fund','transfer this month’s planned amount','compare styles and understand certification','review savings without dipping into essentials'],
+['learn before buying','learn the basics of diamond certification','compare natural and lab-grown diamond options','save two designs you genuinely love'],
+['keep the fund growing','make this month’s planned transfer','compare trusted jewellers and return policies','review the fund against your target'],
+['refine your shortlist','shortlist styles within your savings range','learn about cut, colour, clarity and carat','make the monthly savings transfer'],
+['midyear money check','review six months of jewellery savings','adjust the monthly amount if needed','compare three designs and their total costs'],
+['buying knowledge','check hallmarking and diamond grading details','compare final prices including taxes and making charges','add this month’s savings'],
+['steady progress','review your preferred jewellery style','check the fund and update your target','make the monthly savings transfer'],
+['shortlist thoughtfully','visit or research reputable jewellers','compare certification and buyback terms','add this month’s savings'],
+['plan the purchase','set a comfortable maximum purchase budget','compare final shortlisted pieces','make the monthly savings transfer'],
+['final checks','recheck certification and invoice details','review savings and purchase timing','choose a piece without rushing'],
+['celebrate wisely','review the jewellery fund and final budget','make the purchase if comfortably affordable','record the memory and update your savings plan']
+],
+travel:[
+['open the possibilities','save three nearby trip ideas','check travel time and best season','set a starter travel budget'],
+['find your kind of trip','compare a nature, city and heritage escape','save places you would love to see','start a small travel savings note'],
+['choose a direction','shortlist two destinations within budget','check transport options and travel duration','estimate stay, food and local travel costs'],
+['make it feel possible','compare a weekend and longer itinerary','check leave or class-date constraints','add a planned amount to travel savings'],
+['shape the experience','choose the kind of memories you want','save five experiences for shortlisted places','review the travel budget'],
+['midyear inspiration','compare nearby and farther destinations','check seasonal weather and crowds','update the savings estimate'],
+['narrow the shortlist','choose a first-choice destination','draft a simple two- or three-day itinerary','check transport fares for likely dates'],
+['plan with care','compare safe and well-reviewed stays','estimate local transport and meal costs','add to the travel fund'],
+['make dates realistic','identify a possible travel window','check bookings and cancellation conditions','review total trip cost'],
+['prepare the details','finalise a practical itinerary','make bookings only within your budget','save emergency contacts and travel documents'],
+['get ready to go','confirm transport, stay and essentials','plan a small daily spending limit','prepare a simple packing list'],
+['collect the memory','take the planned trip if timing and budget allow','save photos and a note about your favourite moment','review what you want your next adventure to be']
+],
+home:[
+['give the dream a number','choose a comfortable monthly property saving amount','create or label a separate property fund','write down what owning a place means to you'],
+['make saving automatic','transfer this month’s planned amount','review essential expenses before saving','learn the difference between land and home costs'],
+['understand the basics','learn common property purchase costs','list questions about location and ownership documents','check your savings progress'],
+['build financial clarity','review monthly income and savings','learn about emergency funds and liquidity','add this month’s property savings'],
+['explore locations','note areas you may consider in future','compare broad location factors and connectivity','make the monthly transfer'],
+['midyear review','review six months of property savings','adjust the amount if circumstances changed','learn about registration and stamp duty basics'],
+['protect the foundation','review emergency savings separately','learn why title checks matter','add this month’s property savings'],
+['grow steadily','compare long-term savings options with care','write a realistic future property checklist','review your fund balance'],
+['learn the process','learn basic home-loan and land-purchase terms','list documents buyers should verify','make the monthly transfer'],
+['review the bigger picture','estimate a future down-payment range','review your savings rate and timeline','compare needs versus wants in a future home'],
+['keep the habit','check progress against your yearly savings plan','learn about legal due diligence','add this month’s property savings'],
+['close the year well','calculate total property savings added in 2027','set a realistic next-year savings target','write one next step toward owning a place']
+]
+};
+const easy=['read one page of your exam notes','save one idea or price for later','write one small next step'];
+const state={goals:baseGoals.map(g=>({...g,photo:''})),logs:[],days:{},dailyMinutes:240,movement:{},personalTasks:{},lastView:'today',adapt:{}};
+let storeOK=true,view='today',dateKey=localKey(new Date()),selectedGoal=null;
+function localKey(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
+function parseDate(s){let [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function load(){try{let raw=localStorage.getItem('visionBinder2027');if(raw){let x=JSON.parse(raw);Object.assign(state,x);if(!state.personalTasks)state.personalTasks={}}}catch(e){storeOK=false}}
+function save(){try{localStorage.setItem('visionBinder2027',JSON.stringify(state));storeOK=true;const st=document.getElementById('saveStatus');if(st)st.textContent='saved on this device · '+new Date().toLocaleTimeString()}catch(e){storeOK=false}document.getElementById('warning').style.display=storeOK?'none':'block'}
+function note(msg){state.logs.unshift({at:new Date().toLocaleString(),msg});state.logs=state.logs.slice(0,500);save()}
+function monthIndex(goal,ds){
+ let end=goal.deadline==='long-term'?11:Number(goal.deadline.slice(5,7))-1;
+ let now=parseDate(ds);
+ if(now.getFullYear()<2027)return 0;
+ if(now.getFullYear()>2027)return end;
+ return Math.max(0,Math.min(end,now.getMonth()));
+}
+function goalPlan(g,idx){let arr=planText[g.id]||planText.home;return arr[Math.min(idx,arr.length-1)]}
+function currentMilestone(g,ds){return goalPlan(g,monthIndex(g,ds))}
+function taskPool(ds){return state.goals.map(g=>({g,idx:monthIndex(g,ds),tasks:currentMilestone(g,ds)}))}
+function taskId(g,idx,i){return `${g.id}-${idx}-${i}`}
+function buildDay(ds){
+ if(state.days[ds])return state.days[ds];
+ const pool=taskPool(ds),used=[];
+ // rotate across goals, prioritise goals with fewest recent completions; banking has first priority.
+ const recent=Array.from({length:7},(_,i)=>{let d=parseDate(ds);d.setDate(d.getDate()-i);return localKey(d)});
+ let score=g=>recent.reduce((n,k)=>n+(state.days[k]?.items||[]).filter(x=>x.goal===g.id&&x.done).length,0);
+ let order=[...pool].sort((a,b)=>score(a.g)-score(b.g)||(a.g.id==='career'?-1:0));
+ let picked=[];
+ for(let round=0;round<3;round++){
+   let candidates=order.filter(p=>!picked.some(x=>x.goal===p.g.id));
+   if(!candidates.length)candidates=order;
+   let p=candidates[round%candidates.length]||order[0],i=round%3;
+   let easyMode=!!state.adapt[p.g.id];
+   let text=p.tasks[i]||p.tasks[0];
+   picked.push({id:taskId(p.g,p.idx,i),goal:p.g.id,title:easyMode?easy[0]:text,normal:text,easy:easy[0],minutes:easyMode?5:(p.g.id==='career'?30:15),done:false,idx:p.idx,action:i});
+ }
+ state.days[ds]={items:picked,closed:false};save();return state.days[ds]
+}
+function adaptDay(ds){
+ const prev=parseDate(ds);prev.setDate(prev.getDate()-1);const pk=localKey(prev);
+ if(!state.days[pk]||state.days[pk].adapted)return;
+ let last7=Array.from({length:7},(_,i)=>{let d=parseDate(ds);d.setDate(d.getDate()-i-1);return localKey(d)});
+ state.goals.forEach(g=>{
+  let skipped=last7.reduce((n,k)=>n+(state.days[k]?.items||[]).filter(x=>x.goal===g.id&&!x.done).length,0);
+  let doneRun=0;
+  for(let i=1;i<=3;i++){let d=parseDate(ds);d.setDate(d.getDate()-i);let items=(state.days[localKey(d)]?.items||[]).filter(x=>x.goal===g.id);if(items.length&&items.every(x=>x.done))doneRun++;else break}
+  if(skipped>=3&&!state.adapt[g.id]){state.adapt[g.id]=true;note(`${g.name}: switched to easy actions because ${skipped} actions were skipped in the last 7 days.`)}
+  if(state.adapt[g.id]&&doneRun>=3){delete state.adapt[g.id];note(`${g.name}: returned to regular actions after 3 successful days in a row.`)}
+ });
+ state.days[pk].adapted=true;save()
+}
+function renderCover(){
+ let grid=document.getElementById('coverGrid');
+ grid.innerHTML=state.goals.map((g,i)=>`<article class="goal-tile"><div class="photo" data-photo="${g.id}">${g.photo?`<img src="${esc(g.photo)}" alt="">`:`<span class="add-photo">+ add photo</span>`}</div><div class="tile-foot"><div class="goal-name">${esc(g.name)}</div><div class="goal-meta">${g.deadline==='long-term'?'long-term · 2027 savings habit':months[Number(g.deadline.slice(5,7))-1]+' 2027'}</div><button class="pill" data-open="${g.id}">view plan</button></div></article>`).join('');
+ grid.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openGoal(b.dataset.open));
+ grid.querySelectorAll('[data-photo]').forEach(p=>p.onclick=()=>{let g=state.goals.find(x=>x.id===p.dataset.photo);showToast('use edit goals to add or swap this photo')});
+}
+function fmtDate(ds,opts={weekday:'long',month:'long',day:'numeric',year:'numeric'}){return parseDate(ds).toLocaleDateString('en-US',opts).toLowerCase()}
+function renderToday(){
+ let d=parseDate(dateKey),y=new Date(d);y.setDate(y.getDate()-1);let t=new Date(d);t.setDate(t.getDate()+1);
+ document.getElementById('yesterday').textContent=fmtDate(localKey(y),{month:'short',day:'numeric'});
+ document.getElementById('tomorrow').textContent=fmtDate(localKey(t),{month:'short',day:'numeric'});
+ document.getElementById('dateTitle').textContent=fmtDate(dateKey,{weekday:'long',month:'long',day:'numeric'});
+ let day=buildDay(dateKey);
+ document.getElementById('tasks').innerHTML=day.items.map((a,i)=>{let g=state.goals.find(x=>x.id===a.goal);return `<div class="task ${a.done?'done':''}" data-task="${a.id}"><div class="task-no">0${i+1}</div><div><div class="task-title">${esc(a.title)}</div><div class="task-sub">${esc(g?.name||'goal')} · ${a.minutes} min</div></div><div class="task-time">${a.minutes}m</div></div>`}).join('');
+ document.querySelectorAll('[data-task]').forEach(el=>el.onclick=()=>toggleTask(el.dataset.task));
+ document.getElementById('moveBtn').textContent=state.movement[dateKey]?'done ✓':'mark done';
+ document.getElementById('moveBtn').onclick=()=>{state.movement[dateKey]=!state.movement[dateKey];note(`daily movement ${state.movement[dateKey]?'completed':'unchecked'} · ${dateKey}`);renderToday()};
+ let personal=state.personalTasks[dateKey]||[];
+ document.getElementById('personalTaskList').innerHTML=personal.length?personal.map((x,i)=>`<div style="display:flex;align-items:center;gap:8px;padding:5px 0;font:13px 'Cormorant Garamond'"><input type="checkbox" data-personal-done="${i}" ${x.done?'checked':''}><span style="${x.done?'text-decoration:line-through;opacity:.55':''};flex:1">${esc(x.text)}</span><button type="button" data-personal-delete="${i}" aria-label="Remove task">×</button></div>`).join(''):'<div class="small">No extra tasks yet. Add little reminders as they come to mind.</div>';
+ document.querySelectorAll('[data-personal-done]').forEach(b=>b.onchange=()=>{personal[+b.dataset.personalDone].done=b.checked;state.personalTasks[dateKey]=personal;save();renderToday()});
+ document.querySelectorAll('[data-personal-delete]').forEach(b=>b.onclick=()=>{personal.splice(+b.dataset.personalDelete,1);state.personalTasks[dateKey]=personal;save();renderToday()});
+ document.getElementById('addPersonalTask').onclick=()=>{let input=document.getElementById('personalTaskInput'),v=input.value.trim();if(!v)return;personal.push({text:v,done:false});state.personalTasks[dateKey]=personal;save();renderToday()};
+ document.getElementById('personalTaskInput').onkeydown=e=>{if(e.key==='Enter')document.getElementById('addPersonalTask').click()};
+
+ let dots='';for(let i=6;i>=0;i--){let x=new Date(d);x.setDate(x.getDate()-i);let k=localKey(x),it=state.days[k]?.items||[];dots+=`<span class="dot ${it.length===3&&it.every(a=>a.done)?'full':''}" title="${k}"></span>`}
+ document.getElementById('dots').innerHTML=dots;
+ let streak=0;for(let i=0;i<365;i++){let x=new Date(d);x.setDate(x.getDate()-i);let it=state.days[localKey(x)]?.items||[];if(it.length===3&&it.every(a=>a.done))streak++;else break}
+ document.getElementById('streakText').textContent=`${streak} day${streak===1?'':'s'} in a row`;
+ document.getElementById('warning').style.display=storeOK?'none':'block';
+}
+function toggleTask(id){let day=state.days[dateKey],a=day.items.find(x=>x.id===id);a.done=!a.done;note(`${a.done?'checked':'unchecked'} · ${a.title} · ${dateKey}`);if(day.items.every(x=>x.done)&&!day.closed){day.closed=true;note(`finished day · 3 of 3 · ${dateKey}`)}else if(!a.done&&day.closed){day.closed=false;note(`finished day revised · ${day.items.filter(x=>x.done).length} of 3 · ${dateKey}`)}else if(day.items.some(x=>x.done)&&day.items.filter(x=>x.done).length<3&&!day.partialLogged){day.partialLogged=true;note(`day progress · ${day.items.filter(x=>x.done).length} of 3 · ${dateKey}`)}save();renderToday()}
+function openGoal(id){selectedGoal=id;setView('goal')}
+function renderGoal(){let g=state.goals.find(x=>x.id===selectedGoal);if(!g)return;let max=g.deadline==='long-term'?12:Number(g.deadline.slice(5,7));let idx=monthIndex(g,dateKey);let rows='';for(let i=0;i<max;i++){let tasks=goalPlan(g,i);rows+=`<tr class="${i===idx?'current':''}"><td class="month">${months[i]}</td><td><div class="milestone">${esc(tasks[0])}</div><ul>${tasks.map((x,j)=>`<li>${esc(x)}</li>`).join('')}</ul></td></tr>`}
+ document.getElementById('goalScreen').innerHTML=`<div class="page-head"><span class="mono small">goal ${String(state.goals.indexOf(g)+1).padStart(2,'0')}</span><button class="pill" id="backToday">today</button></div><h2 class="goal-hero">${esc(g.name)}</h2><div class="goal-sub">month ${idx+1} of ${max} · ${g.deadline==='long-term'?'long-term savings path':months[idx]+' 2027'}</div><div class="section-label">monthly ledger · 2027</div><table class="ledger"><thead><tr><th>month</th><th>milestone & actions</th></tr></thead><tbody>${rows}</tbody></table>`;
+ document.getElementById('backToday').onclick=()=>setView('today');
+}
+function renderLog(){document.getElementById('logList').innerHTML=state.logs.length?state.logs.map(x=>`<li><span class="log-time">${esc(x.at)}</span>${esc(x.msg)}</li>`).join(''):'<li class="note">your little steps will appear here.</li>'}
+function renderEdit(){
+ document.getElementById('editForms').innerHTML=state.goals.map(g=>`<div class="goal-tile" style="margin-bottom:14px"><div class="goal-name">${esc(g.name)}</div><div class="edit-row"><div class="field"><label>goal name</label><input id="name-${g.id}" value="${esc(g.name)}"></div><div class="field"><label>deadline</label><select id="deadline-${g.id}">${['2027-05','2027-12','long-term'].map(v=>`<option value="${v}" ${g.deadline===v?'selected':''}>${v==='long-term'?'long-term':v==='2027-05'?'may 2027':'december 2027'}</option>`).join('')}</select></div></div><div class="field"><label>paste image link</label><input id="url-${g.id}" placeholder="https://…" value=""><div class="photo-tools"><button data-upload="${g.id}">upload photo</button><button data-link="${g.id}">use image link</button><button data-swap="${g.id}">swap photo</button><input type="file" accept="image/*" id="file-${g.id}" hidden></div></div><button class="save" data-save="${g.id}" style="margin-top:12px">save changes</button></div>`).join('');
+ state.goals.forEach(g=>{
+  document.querySelector(`[data-upload="${g.id}"]`).onclick=()=>document.getElementById(`file-${g.id}`).click();
+  document.getElementById(`file-${g.id}`).onchange=e=>{let f=e.target.files[0];if(!f)return;let img=new Image(),url=URL.createObjectURL(f);img.onload=()=>{let c=document.createElement('canvas'),scale=Math.min(1,800/Math.max(img.width,img.height));c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext('2d').drawImage(img,0,0,c.width,c.height);g.photo=c.toDataURL('image/jpeg',.82);URL.revokeObjectURL(url);save();renderCover();showToast('photo added')};img.src=url};
+  document.querySelector(`[data-link="${g.id}"]`).onclick=()=>{let v=document.getElementById(`url-${g.id}`).value.trim();if(!/^https?:\/\//i.test(v)){showToast('paste a valid image link first');return}g.photo=v;save();renderCover();showToast('photo updated')};
+  document.querySelector(`[data-swap="${g.id}"]`).onclick=()=>{let v=prompt('paste a new image link, or leave blank to clear the photo');if(v===null)return;g.photo=v.trim();save();renderCover();showToast(g.photo?'photo swapped':'photo cleared')};
+  document.querySelector(`[data-save="${g.id}"]`).onclick=()=>{let name=document.getElementById(`name-${g.id}`).value.trim(),deadline=document.getElementById(`deadline-${g.id}`).value;if(!name){showToast('add a goal name');return}let changed=name!==g.name||deadline!==g.deadline;g.name=name;g.deadline=deadline;if(changed)note(`${g.name}: goal details changed; plan rebuilt from today. ask me in chat to rewrite this goal's milestones.`);save();renderCover();renderEdit();showToast('goal saved')};
+ });
+}
+function showToast(s){let t=document.getElementById('toast');t.textContent=s;t.style.display='block';setTimeout(()=>t.style.display='none',2200)}
+function setView(v){view=v;if(['cover','today','log','edit'].includes(v))state.lastView=v;save();document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===v));document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));if(v==='cover')document.getElementById('cover').classList.add('active');if(v==='today')document.getElementById('today').classList.add('active');if(v==='goal'){renderGoal();document.getElementById('goalScreen').classList.add('active')}if(v==='log'){renderLog();document.getElementById('logScreen').classList.add('active')}if(v==='edit'){renderEdit();document.getElementById('editScreen').classList.add('active')}
+ if(innerWidth<=700){document.querySelectorAll('.page').forEach(p=>p.classList.remove('show'));(v==='cover'?document.getElementById('leftPage'):document.getElementById('rightPage')).classList.add('show')}
+}
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>setView(b.dataset.view));
+document.getElementById('yesterday').onclick=()=>{let d=parseDate(dateKey);d.setDate(d.getDate()-1);dateKey=localKey(d);renderToday()};
+document.getElementById('tomorrow').onclick=()=>{let d=parseDate(dateKey);d.setDate(d.getDate()+1);dateKey=localKey(d);adaptDay(dateKey);buildDay(dateKey);renderToday()};
+load();adaptDay(dateKey);buildDay(dateKey);renderCover();renderToday();setView(['cover','today','log','edit'].includes(state.lastView)?state.lastView:'today');
+window.addEventListener('resize',()=>setView(view));
+})();
+</script>
+</body></html>
